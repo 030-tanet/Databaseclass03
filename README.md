@@ -1,1 +1,35 @@
-# Databaseclass03
+## UserType
+
+| Attribute | Description |
+|---|---|
+| customer | customer of the system |
+| admin | manager of the system |
+
+## User
+
+| Attribute | Data Type | Description | Contraints |
+|---|---|---|---|
+| user_id | serial | unique identifier of user | Primary Key |
+| firstname | varchar(255) | user's firstname | Not Null |
+| surname | varchar(255) | user's surname | Not Null |
+| phonenumber | varchar(10) | user's phonenumber | Not Null |
+| user_type | UserType | role of the user | default(customer) |
+
+## Appointment
+
+| Attribute | Data Type | Description | Contraints |
+|---|---|---|---|
+| appointment_id | serial | unique identifier of appointment | Primary Key |
+| broken_part | varchar(255) | the part of the car that is broken and need to be fix | None |
+| short_description | varchar(255) | brife description of the appointment | None |
+| user_id | integer | user id of user that created this appointment | Foreign Key, Not Null |
+| car_id | integer | car id of the car that needs fixing | Foreign Key, Not Null |
+
+## Car
+
+| Attribute | Data Type | Description | Contraints |
+|---|---|---|---|
+| car_id | serial | unique identifier of car | Primary Key |
+| brand | varchar(255) | brand of the car | Not Null |
+| model | varchar(255) | model of the car | Not Null |
+| owner | integer | owner of the car | Not Null |
