@@ -33,3 +33,20 @@
 | brand | varchar(255) | brand of the car | Not Null |
 | model | varchar(255) | model of the car | Not Null |
 | owner | integer | owner of the car | Not Null |
+
+## Movie
+| Attribute | Data Type | Description | Contraints |
+|---|---|---|---|
+| movie_id | serial | unique identifier of movie | Primary Key |
+| category_id | integer | category id of category | Not Null |
+| title | varchar(255) | name of movie | Not Null |
+| duration | integr | long of movie | Not Null |
+| dub_language | varchar(255) | dub language of movie | Not Null |
+| sub_language | varchar(255) | sub language of movie | Not Null |
+
+## Customer
+| Attribute | Data Type | Description | Contraints |
+|---|---|---|---|
+| customer_id | serial | unique identifier of movie | Primary Key |
+| firstname | varchar(255) | user's firstname | Not Null |
+| surname | varchar(255) | user's surname | Not Null |
